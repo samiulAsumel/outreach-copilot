@@ -11,5 +11,6 @@ if (!rootEl) {
 createRoot(rootEl).render(
   <StrictMode>
     <App />
+    <footer style={{ textAlign: 'center', fontSize: 12, opacity: 0.7, padding: 12 }}>Designed &amp; developed by samiulAsumel · Built with Claude Code</footer>
   </StrictMode>
 );

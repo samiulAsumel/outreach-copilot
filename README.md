@@ -201,3 +201,7 @@ channel.
   sidebar/multi-view navigation restructure (the app is still a single scrolling
   page — considered for this UI pass and deliberately deferred as higher-risk
   than the changes above, since it would touch every component's layout at once).
+
+## Author
+
+Designed & developed by [samiulAsumel](https://github.com/samiulAsumel) · Built with Claude Code
